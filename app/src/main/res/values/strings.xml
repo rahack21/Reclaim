@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Reclaim</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_limits">Limits</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="notification_channel_alerts">Usage Alerts</string>
+    <string name="notification_channel_alerts_desc">Alerts when daily limits, app limits, or curfews are reached.</string>
+    <string name="notification_channel_monitor">Focus &amp; Guard Monitor</string>
+    <string name="notification_channel_monitor_desc">Keeps Focus Mode and automatic app limit blocking active.</string>
+
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_focus_banner">Calm zen landscape banner</string>
+    <string name="cd_add_app">Add app to monitor</string>
+    <string name="cd_shuffle_quote">Next motivational quote</string>
+    <string name="cd_favorite_quote">Toggle favorite quote</string>
+    <string name="cd_share_report">Share weekly report</string>
+    <string name="cd_alerts">Open alerts history</string>
+    <string name="cd_theme_toggle">Switch theme</string>
+</resources>

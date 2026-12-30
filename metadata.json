@@ -1,0 +1,6 @@
+{
+  "name": "Reclaim",
+  "description": "Minimalist screen-time tracker and smartphone addiction reducer with focus mode, category limits, curfews, alerts, motivational quotes, and weekly reports saved in a secure local database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
